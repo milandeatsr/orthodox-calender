@@ -5,7 +5,7 @@ async function fetchData(res) {
 
     // A network request is simulated here, Reference documentation: https://jsonplaceholder.typicode.com/
     const response = await fetch({
-      url: 'https://jsonplaceholder.typicode.com/todos/1',
+      url: 'https://api.sky-routes.com/kalendar.json',
       method: 'GET'
     })
     const resBody = typeof response.body === 'string' ? JSON.parse(response.body) : response.body
