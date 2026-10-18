@@ -1,24 +1,53 @@
 import { BaseSideService } from "@zeppos/zml/base-side";
 
+
 async function fetchData(res) {
   try {
-
-    // A network request is simulated here, Reference documentation: https://jsonplaceholder.typicode.com/
     const response = await fetch({
-      url: 'https://api.sky-routes.com/kalendar.json',
-      method: 'GET'
-    })
-    const resBody = typeof response.body === 'string' ? JSON.parse(response.body) : response.body
+      url: "https://api.sky-routes.com/kalendar.json",
+      method: "GET"
+    });
+
+    const resBody =
+      typeof response.body === "string"
+        ? JSON.parse(response.body)
+        : response.body;
+
+    const heute = new Date().toISOString().split("T")[0];
+
+    
+const tag = resBody.dani.find(
+  tag => tag.gregorijanski_datum === heute
+);
+
+if (tag) {
+  const praznici = tag.praznici.map(praznik => ({
+    id: praznik.id,
+    kategorija: praznik.kategorija,
+    rang: praznik.rang,
+    naziv: praznik.naziv.sr
+  }));
+
+  res(null, {
+    result: praznici
+  });
+
+} else {
+  res(null, {
+    result: "Kein Eintrag für heute gefunden"
+  });
+}
+
+
+  } catch (error) {
+    console.log("Fehler beim Abrufen:", error);
 
     res(null, {
-      result: resBody,
-    });
-  } catch (error) {
-    res(null, {
-      result: "ERROR",
+      result: "ERROR"
     });
   }
-};
+}
+
 
 AppSideService(
   BaseSideService({
