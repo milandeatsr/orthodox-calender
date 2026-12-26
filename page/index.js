@@ -1,47 +1,24 @@
 import * as hmUI from "@zos/ui";
-import { log as Logger } from "@zos/utils";
-import { getLanguage } from "@zos/i18n";
+import { log as Logger, px } from "@zos/utils";
 import { BasePage } from "@zeppos/zml/base-page";
-import { getString, pickLocalizedName } from "./locale";
+import { getString, formatTodayDate } from "./locale";
+import {
+  getDeviceLangCode,
+  isFastDay,
+  getTodayHolidays,
+  formatHolidays,
+  requestCalendarData,
+} from "../utils/calendar";
 
 const logger = Logger.getLogger("orthodox-calendar");
-
-function getDeviceLangCode() {
-  try {
-    if (typeof getLanguage === "function") {
-      return getLanguage();
-    }
-  } catch (_e) {
-    // ignore
-  }
-  return undefined;
-}
-
-function getTodayISO() {
-  const now = new Date();
-  const y = now.getFullYear();
-  const m = String(now.getMonth() + 1).padStart(2, "0");
-  const d = String(now.getDate()).padStart(2, "0");
-  return `${y}-${m}-${d}`;
-}
-
-function formatHolidays(holidays, lang, deviceLangCode) {
-  return holidays
-    .map((h) => {
-      const name = pickLocalizedName(h.naziv, lang, deviceLangCode) || h.id || "";
-      const meta = [h.rang, h.kategorija].filter(Boolean).join(" • ");
-      return meta ? `${name}\n${meta}` : name;
-    })
-    .filter(Boolean)
-    .join("\n\n");
-}
 
 Page(
   BasePage({
     state: {
+      dateWidget: null,
       statusWidget: null,
       titleWidget: null,
-      lang: "auto",
+      lang: "sr-RS",
       deviceLangCode: undefined,
       isFastDay: false,
       statusKey: "loading",
@@ -59,28 +36,40 @@ Page(
     },
 
     build() {
-      const dayOfWeek = new Date().getDay(); // 0 (Sun) - 6 (Sat)
-      this.state.isFastDay = dayOfWeek === 3 || dayOfWeek === 5; // Wed/Fri
+      this.state.isFastDay = isFastDay();
       const t = (key) => getString(key, this.state.lang);
 
-      this.state.titleWidget = hmUI.createWidget(hmUI.widget.TEXT, {
-        x: 20,
-        y: 24,
-        w: 440,
-        h: 48,
-        color: 0xaaaaaa,
-        text_size: 32,
+      this.state.dateWidget = hmUI.createWidget(hmUI.widget.TEXT, {
+        x: px(40),
+        y: px(40),
+        w: px(400),
+        h: px(40),
+        color: 0xdddddd,
+        text_size: px(24),
         align_h: hmUI.align.CENTER_H,
+        align_v: hmUI.align.CENTER_V,
+        text: formatTodayDate(this.state.lang, this.state.deviceLangCode),
+      });
+
+      this.state.titleWidget = hmUI.createWidget(hmUI.widget.TEXT, {
+        x: px(20),
+        y: px(84),
+        w: px(440),
+        h: px(44),
+        color: 0xaaaaaa,
+        text_size: px(30),
+        align_h: hmUI.align.CENTER_H,
+        align_v: hmUI.align.CENTER_V,
         text: this.state.isFastDay ? t("fast_day") : t("non_fast_day"),
       });
 
       this.state.statusWidget = hmUI.createWidget(hmUI.widget.TEXT, {
-        x: 24,
-        y: 80,
-        w: 432,
-        h: 210,
+        x: px(32),
+        y: px(132),
+        w: px(416),
+        h: px(162),
         color: 0xffffff,
-        text_size: 36,
+        text_size: px(34),
         align_h: hmUI.align.CENTER_H,
         text_style: hmUI.text_style.WRAP,
         text: t(this.state.statusKey),
@@ -88,26 +77,26 @@ Page(
 
       if (this.state.isFastDay) {
         hmUI.createWidget(hmUI.widget.IMG, {
-          x: 70,
-          y: 300,
-          w: 140,
-          h: 140,
+          x: px(70),
+          y: px(300),
+          w: px(140),
+          h: px(140),
           src: "wineandbread.png",
         });
 
         hmUI.createWidget(hmUI.widget.IMG, {
-          x: 270,
-          y: 300,
-          w: 140,
-          h: 140,
+          x: px(270),
+          y: px(300),
+          w: px(140),
+          h: px(140),
           src: "fish.png",
         });
       } else {
         hmUI.createWidget(hmUI.widget.IMG, {
-          x: 170,
-          y: 300,
-          w: 140,
-          h: 140,
+          x: px(170),
+          y: px(300),
+          w: px(140),
+          h: px(140),
           src: "fried-chicken.png",
         });
       }
@@ -134,6 +123,12 @@ Page(
 
     applyLanguage() {
       const t = (key) => getString(key, this.state.lang);
+      if (this.state.dateWidget) {
+        this.state.dateWidget.setProperty(
+          hmUI.prop.TEXT,
+          formatTodayDate(this.state.lang, this.state.deviceLangCode)
+        );
+      }
       if (this.state.titleWidget) {
         this.state.titleWidget.setProperty(
           hmUI.prop.TEXT,
@@ -144,9 +139,7 @@ Page(
     },
 
     fetchData() {
-      this.request({
-        method: "GET_DATA",
-      })
+      requestCalendarData()
         .then((data) => {
           logger.log("receive data");
 
@@ -164,11 +157,7 @@ Page(
             return;
           }
 
-          const today = getTodayISO();
-          const days = result && Array.isArray(result.dani) ? result.dani : [];
-          const todayEntry = days.find((d) => d && d.gregorijanski_datum === today);
-          const holidays =
-            todayEntry && Array.isArray(todayEntry.praznici) ? todayEntry.praznici : [];
+          const holidays = getTodayHolidays(result);
 
           if (holidays.length > 0) {
             this.state.holidays = holidays;

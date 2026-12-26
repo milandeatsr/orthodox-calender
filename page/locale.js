@@ -48,8 +48,23 @@ export function resolveNameKey(lang, deviceLangCode) {
   if (code === 24) return "sr";
   if (code === 2) return "en";
 
-  // Fallback
-  return "en";
+  // Default / unknown language: Serbian (Latin)
+  return "sr";
+}
+
+// Weekday names for the compact "Freitag, 26.12.2026" date line.
+const WEEKDAYS = {
+  en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  de: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
+  sr: ["Nedelja", "Ponedeljak", "Utorak", "Sreda", "Četvrtak", "Petak", "Subota"],
+};
+
+export function formatTodayDate(lang, deviceLangCode, date = new Date()) {
+  const names = WEEKDAYS[resolveNameKey(lang, deviceLangCode)] || WEEKDAYS.en;
+  const dd = String(date.getDate()).padStart(2, "0");
+  const mm = String(date.getMonth() + 1).padStart(2, "0");
+  const yyyy = date.getFullYear();
+  return `${names[date.getDay()]}, ${dd}.${mm}.${yyyy}`;
 }
 
 export function pickLocalizedName(naziv, lang, deviceLangCode) {
@@ -57,9 +72,9 @@ export function pickLocalizedName(naziv, lang, deviceLangCode) {
   const key = resolveNameKey(lang, deviceLangCode);
   return (
     naziv[key] ||
-    naziv.en ||
     naziv.sr ||
     naziv["sr-Cyrl"] ||
+    naziv.en ||
     naziv.de ||
     ""
   );

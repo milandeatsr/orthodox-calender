@@ -14,7 +14,7 @@ msgid "language_de"
 msgstr "German"
 
 msgid "language_sr"
-msgstr "Serbian"
+msgstr "Serbian (Latin)"
 
 msgid "language_hint"
-msgstr "Choose the app language. System default follows the device language. The selection is saved and applied when the watch loads data."
+msgstr "Choose the app language. Default is Serbian (Latin). System default follows the device language. The selection is saved and applied when the watch loads data."

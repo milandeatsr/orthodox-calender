@@ -3,15 +3,15 @@ import { gettext } from "i18n";
 const LANG_KEY = "appLanguage";
 
 const LANG_OPTIONS = [
+  { value: "sr-RS", labelKey: "language_sr" },
   { value: "auto", labelKey: "language_auto" },
   { value: "en-US", labelKey: "language_en" },
   { value: "de-DE", labelKey: "language_de" },
-  { value: "sr-RS", labelKey: "language_sr" },
 ];
 
 AppSettingsPage({
   build(props) {
-    const current = props.settingsStorage.getItem(LANG_KEY) || "auto";
+    const current = props.settingsStorage.getItem(LANG_KEY) || "sr-RS";
 
     const setLanguage = (value) => {
       props.settingsStorage.setItem(LANG_KEY, value);

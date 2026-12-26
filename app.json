@@ -2,7 +2,7 @@
   "configVersion": "v3",
   "app": {
     "appId": 25818,
-    "appName": "Orthodox Calendar",
+    "appName": "Serbian Orthodox Calendar",
     "appType": "app",
     "version": {
       "code": 1,
@@ -33,6 +33,135 @@
         },
         "setting": {
           "path": "setting/index"
+        },
+        "secondary-widget": {
+          "widgets": [
+            {
+              "path": "secondary-widget/index",
+              "icon": "widget-icon.png",
+              "preview": "preview.png",
+              "name": "Orthodox Calendar",
+              "i18n": {
+                "zh-CN": {
+                  "name": "东正教日历"
+                },
+                "zh-TW": {
+                  "name": "東正教日曆"
+                },
+                "en-US": {
+                  "name": "Orthodox Calendar"
+                },
+                "es-ES": {
+                  "name": "Calendario ortodoxo"
+                },
+                "ru-RU": {
+                  "name": "Православный календарь"
+                },
+                "ko-KR": {
+                  "name": "Orthodox Calendar"
+                },
+                "fr-FR": {
+                  "name": "Calendrier orthodoxe"
+                },
+                "de-DE": {
+                  "name": "Orthodoxer Kalender"
+                },
+                "id-ID": {
+                  "name": "Orthodox Calendar"
+                },
+                "pl-PL": {
+                  "name": "Orthodox Calendar"
+                },
+                "it-IT": {
+                  "name": "Calendario ortodosso"
+                },
+                "ja-JP": {
+                  "name": "Orthodox Calendar"
+                },
+                "th-TH": {
+                  "name": "Orthodox Calendar"
+                },
+                "ar-EG": {
+                  "name": "Orthodox Calendar"
+                },
+                "vi-VN": {
+                  "name": "Orthodox Calendar"
+                },
+                "pt-PT": {
+                  "name": "Orthodox Calendar"
+                },
+                "nl-NL": {
+                  "name": "Orthodox Calendar"
+                },
+                "tr-TR": {
+                  "name": "Orthodox Calendar"
+                },
+                "uk-UA": {
+                  "name": "Православний календар"
+                },
+                "iw-IL": {
+                  "name": "Orthodox Calendar"
+                },
+                "pt-BR": {
+                  "name": "Orthodox Calendar"
+                },
+                "ro-RO": {
+                  "name": "Orthodox Calendar"
+                },
+                "cs-CZ": {
+                  "name": "Orthodox Calendar"
+                },
+                "el-GR": {
+                  "name": "Ορθόδοξο Ημερολόγιο"
+                },
+                "sr-RS": {
+                  "name": "Pravoslavni kalendar"
+                },
+                "ca-ES": {
+                  "name": "Orthodox Calendar"
+                },
+                "fi-FI": {
+                  "name": "Orthodox Calendar"
+                },
+                "nb-NO": {
+                  "name": "Orthodox Calendar"
+                },
+                "da-DK": {
+                  "name": "Orthodox Calendar"
+                },
+                "sv-SE": {
+                  "name": "Orthodox Calendar"
+                },
+                "hu-HU": {
+                  "name": "Orthodox Calendar"
+                },
+                "ms-MY": {
+                  "name": "Orthodox Calendar"
+                },
+                "sk-SK": {
+                  "name": "Orthodox Calendar"
+                },
+                "hi-IN": {
+                  "name": "Orthodox Calendar"
+                }
+              },
+              "runtime": {
+                "type": "js"
+              }
+            }
+          ]
+        },
+        "app-widget": {
+          "widgets": [
+            {
+              "path": "app-widget/index",
+              "icon": "widget-icon.png",
+              "name": "Orthodox Calendar",
+              "runtime": {
+                "type": "js"
+              }
+            }
+          ]
         }
       },
       "platforms": [
@@ -44,15 +173,584 @@
     }
   },
   "i18n": {
+    "zh-CN": {
+      "appName": "东正教日历",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "东正教日历"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "东正教日历"
+          }
+        ]
+      }
+    },
+    "zh-TW": {
+      "appName": "東正教日曆",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "東正教日曆"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "東正教日曆"
+          }
+        ]
+      }
+    },
     "en-US": {
-      "appName": "Orthodox Calendar"
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "es-ES": {
+      "appName": "Calendario ortodoxo",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Calendario ortodoxo"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Calendario ortodoxo"
+          }
+        ]
+      }
+    },
+    "ru-RU": {
+      "appName": "Православный календарь",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Православный календарь"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Православный календарь"
+          }
+        ]
+      }
+    },
+    "ko-KR": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "fr-FR": {
+      "appName": "Calendrier orthodoxe",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Calendrier orthodoxe"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Calendrier orthodoxe"
+          }
+        ]
+      }
     },
     "de-DE": {
-      "appName": "Orthodoxer Kalender"
+      "appName": "Orthodoxer Kalender",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodoxer Kalender"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodoxer Kalender"
+          }
+        ]
+      }
+    },
+    "id-ID": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "pl-PL": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "it-IT": {
+      "appName": "Calendario ortodosso",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Calendario ortodosso"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Calendario ortodosso"
+          }
+        ]
+      }
+    },
+    "ja-JP": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "th-TH": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "ar-EG": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "vi-VN": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "pt-PT": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "nl-NL": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "tr-TR": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "uk-UA": {
+      "appName": "Православний календар",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Православний календар"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Православний календар"
+          }
+        ]
+      }
+    },
+    "iw-IL": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "pt-BR": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "ro-RO": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "cs-CZ": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "el-GR": {
+      "appName": "Ορθόδοξο Ημερολόγιο",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Ορθόδοξο Ημερολόγιο"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Ορθόδοξο Ημερολόγιο"
+          }
+        ]
+      }
     },
     "sr-RS": {
-      "appName": "Pravoslavni kalendar"
+      "appName": "Pravoslavni kalendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Pravoslavni kalendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Pravoslavni kalendar"
+          }
+        ]
+      }
+    },
+    "ca-ES": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "fi-FI": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "nb-NO": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "da-DK": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "sv-SE": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "hu-HU": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "ms-MY": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "sk-SK": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
+    },
+    "hi-IN": {
+      "appName": "Orthodox Calendar",
+      "app-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      },
+      "secondary-widget": {
+        "widgets": [
+          {
+            "name": "Orthodox Calendar"
+          }
+        ]
+      }
     }
   },
-  "defaultLanguage": "en-US"
+  "defaultLanguage": "sr-RS"
 }

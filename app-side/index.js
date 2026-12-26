@@ -8,9 +8,9 @@ function getLanguagePreference() {
     // eslint-disable-next-line no-undef
     const store = typeof settings !== "undefined" ? settings.settingsStorage : null;
     const value = store && store.getItem ? store.getItem(LANG_KEY) : null;
-    return value || "auto";
+    return value || "sr-RS";
   } catch (_e) {
-    return "auto";
+    return "sr-RS";
   }
 }
 

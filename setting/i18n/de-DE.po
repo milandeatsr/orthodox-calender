@@ -14,7 +14,7 @@ msgid "language_de"
 msgstr "Deutsch"
 
 msgid "language_sr"
-msgstr "Serbisch"
+msgstr "Serbisch (Latinica)"
 
 msgid "language_hint"
-msgstr "Wähle die App-Sprache. „Systemstandard“ folgt der Gerätesprache. Die Auswahl wird gespeichert und beim Laden der Daten auf der Uhr angewendet."
+msgstr "Wähle die App-Sprache. Standard ist Serbisch (Latinica). „Systemstandard“ folgt der Gerätesprache. Die Auswahl wird gespeichert und beim Laden der Daten auf der Uhr angewendet."

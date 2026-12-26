@@ -14,7 +14,7 @@ msgid "language_de"
 msgstr "Nemački"
 
 msgid "language_sr"
-msgstr "Srpski"
+msgstr "Srpski (latinica)"
 
 msgid "language_hint"
-msgstr "Izaberi jezik aplikacije. „Sistemski podrazumevano“ prati jezik uređaja. Izbor se čuva i primenjuje kada sat učita podatke."
+msgstr "Izaberi jezik aplikacije. Podrazumevano je srpski (latinica). „Sistemski podrazumevano“ prati jezik uređaja. Izbor se čuva i primenjuje kada sat učita podatke."
