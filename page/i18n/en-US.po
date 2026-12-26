@@ -1,2 +1,17 @@
-msgid "example"
-msgstr "This is an example in device"
+msgid "loading"
+msgstr "Loading..."
+
+msgid "error_loading"
+msgstr "Error loading data"
+
+msgid "fast_day"
+msgstr "Fast day (Wed/Fri)"
+
+msgid "non_fast_day"
+msgstr "No fast today"
+
+msgid "no_holiday"
+msgstr "No feast today"
+
+msgid "today"
+msgstr "Today"

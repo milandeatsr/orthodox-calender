@@ -1,2 +1,20 @@
-msgid "example"
-msgstr "Ovo je primer u postavkama aplikacije"
+msgid "settings_title"
+msgstr "Podešavanja pravoslavnog kalendara"
+
+msgid "language_label"
+msgstr "Jezik"
+
+msgid "language_auto"
+msgstr "Sistemski podrazumevano"
+
+msgid "language_en"
+msgstr "Engleski"
+
+msgid "language_de"
+msgstr "Nemački"
+
+msgid "language_sr"
+msgstr "Srpski"
+
+msgid "language_hint"
+msgstr "Izaberi jezik aplikacije. „Sistemski podrazumevano“ prati jezik uređaja. Izbor se čuva i primenjuje kada sat učita podatke."

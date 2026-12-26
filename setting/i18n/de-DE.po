@@ -1,2 +1,20 @@
-msgid "example"
-msgstr "Dies ist ein Beispiel in den App-Einstellungen"
+msgid "settings_title"
+msgstr "Einstellungen Orthodoxer Kalender"
+
+msgid "language_label"
+msgstr "Sprache"
+
+msgid "language_auto"
+msgstr "Systemstandard"
+
+msgid "language_en"
+msgstr "Englisch"
+
+msgid "language_de"
+msgstr "Deutsch"
+
+msgid "language_sr"
+msgstr "Serbisch"
+
+msgid "language_hint"
+msgstr "Wähle die App-Sprache. „Systemstandard“ folgt der Gerätesprache. Die Auswahl wird gespeichert und beim Laden der Daten auf der Uhr angewendet."

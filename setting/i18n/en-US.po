@@ -1,2 +1,20 @@
-msgid "example"
-msgstr "This is an example in app-side"
+msgid "settings_title"
+msgstr "Orthodox Calendar settings"
+
+msgid "language_label"
+msgstr "Language"
+
+msgid "language_auto"
+msgstr "System default"
+
+msgid "language_en"
+msgstr "English"
+
+msgid "language_de"
+msgstr "German"
+
+msgid "language_sr"
+msgstr "Serbian"
+
+msgid "language_hint"
+msgstr "Choose the app language. System default follows the device language. The selection is saved and applied when the watch loads data."

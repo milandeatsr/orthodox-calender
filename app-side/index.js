@@ -1,53 +1,40 @@
 import { BaseSideService } from "@zeppos/zml/base-side";
 
+const LANG_KEY = "appLanguage";
 
-async function fetchData(res) {
+function getLanguagePreference() {
   try {
-    const response = await fetch({
-      url: "https://api.sky-routes.com/kalendar.json",
-      method: "GET"
-    });
-
-    const resBody =
-      typeof response.body === "string"
-        ? JSON.parse(response.body)
-        : response.body;
-
-    const heute = new Date().toISOString().split("T")[0];
-
-    
-const tag = resBody.dani.find(
-  tag => tag.gregorijanski_datum === heute
-);
-
-if (tag) {
-  const praznici = tag.praznici.map(praznik => ({
-    id: praznik.id,
-    kategorija: praznik.kategorija,
-    rang: praznik.rang,
-    naziv: praznik.naziv.sr
-  }));
-
-  res(null, {
-    result: praznici
-  });
-
-} else {
-  res(null, {
-    result: "Kein Eintrag für heute gefunden"
-  });
-}
-
-
-  } catch (error) {
-    console.log("Fehler beim Abrufen:", error);
-
-    res(null, {
-      result: "ERROR"
-    });
+    // settingsStorage is available in the Zepp companion runtime
+    // eslint-disable-next-line no-undef
+    const store = typeof settings !== "undefined" ? settings.settingsStorage : null;
+    const value = store && store.getItem ? store.getItem(LANG_KEY) : null;
+    return value || "auto";
+  } catch (_e) {
+    return "auto";
   }
 }
 
+async function fetchData(res) {
+  const lang = getLanguagePreference();
+  try {
+    const response = await fetch({
+      url: "https://api.sky-routes.com/kalendar.json",
+      method: "GET",
+    });
+    const resBody =
+      typeof response.body === "string" ? JSON.parse(response.body) : response.body;
+
+    res(null, {
+      result: resBody,
+      lang,
+    });
+  } catch (error) {
+    res(null, {
+      result: { error: String(error && error.message ? error.message : error) },
+      lang,
+    });
+  }
+}
 
 AppSideService(
   BaseSideService({
@@ -56,9 +43,15 @@ AppSideService(
     },
 
     onRequest(req, res) {
-      console.log("=====>,", req.method);
+      console.log("onRequest:", req.method);
       if (req.method === "GET_DATA") {
         fetchData(res);
+      }
+    },
+
+    onSettingsChange({ key, newValue, oldValue }) {
+      if (key === LANG_KEY) {
+        console.log("Language preference changed:", oldValue, "->", newValue);
       }
     },
 

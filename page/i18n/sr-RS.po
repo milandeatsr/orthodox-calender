@@ -1,2 +1,17 @@
-msgid "example"
-msgstr "Ovo je primer u uređaju"
+msgid "loading"
+msgstr "Učitavanje..."
+
+msgid "error_loading"
+msgstr "Greška pri učitavanju podataka"
+
+msgid "fast_day"
+msgstr "Postni dan (sre/pet)"
+
+msgid "non_fast_day"
+msgstr "Danas nema posta"
+
+msgid "no_holiday"
+msgstr "Danas nema praznika"
+
+msgid "today"
+msgstr "Danas"

@@ -2,7 +2,7 @@
   "configVersion": "v3",
   "app": {
     "appId": 25818,
-    "appName": "Orthodox Calender",
+    "appName": "Orthodox Calendar",
     "appType": "app",
     "version": {
       "code": 1,
@@ -10,7 +10,7 @@
     },
     "icon": "cathedral-of-saint-sava.png",
     "vender": "zepp",
-    "description": "Application for Christians to have an overview of how to fasten"
+    "description": "Orthodox fasting calendar overview"
   },
   "permissions": [],
   "runtime": {
@@ -45,7 +45,13 @@
   },
   "i18n": {
     "en-US": {
-      "appName": "Orthodox Calender"
+      "appName": "Orthodox Calendar"
+    },
+    "de-DE": {
+      "appName": "Orthodoxer Kalender"
+    },
+    "sr-RS": {
+      "appName": "Pravoslavni kalendar"
     }
   },
   "defaultLanguage": "en-US"
