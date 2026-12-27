@@ -7,7 +7,11 @@ const STRINGS = {
     fast_day: "Fast day (Wed/Fri)",
     non_fast_day: "No fast today",
     no_holiday: "No feast today",
+    next_holiday: "Next feast:",
     today: "Today",
+    slava_label: "Slava",
+    slava_reminder_text_f: "Your {Name} has Slava today",
+    slava_reminder_text_m: "Your {Name} has Slava today",
   },
   "de-DE": {
     loading: "Laden...",
@@ -15,7 +19,11 @@ const STRINGS = {
     fast_day: "Fastentag (Mi/Fr)",
     non_fast_day: "Heute kein Fasten",
     no_holiday: "Heute kein Feiertag",
+    next_holiday: "Nächster Feiertag:",
     today: "Heute",
+    slava_label: "Slava",
+    slava_reminder_text_f: "Deine {Name} hat heute Slava",
+    slava_reminder_text_m: "Dein {Name} hat heute Slava",
   },
   "sr-RS": {
     loading: "Učitavanje...",
@@ -23,7 +31,11 @@ const STRINGS = {
     fast_day: "Postni dan (sre/pet)",
     non_fast_day: "Danas nema posta",
     no_holiday: "Danas nema praznika",
+    next_holiday: "Sledeći praznik:",
     today: "Danas",
+    slava_label: "Slava",
+    slava_reminder_text_f: "Tvoja {Name} ima danas Slavu",
+    slava_reminder_text_m: "Tvoj {Name} ima danas Slavu",
   },
 };
 

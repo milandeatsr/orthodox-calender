@@ -18,3 +18,69 @@ msgstr "Srpski (latinica)"
 
 msgid "language_hint"
 msgstr "Izaberi jezik aplikacije. Podrazumevano je srpski (latinica). „Sistemski podrazumevano“ prati jezik uređaja. Izbor se čuva i primenjuje kada sat učita podatke."
+
+msgid "slava_section_title"
+msgstr "Slava (porodične slave)"
+
+msgid "slava_hint"
+msgstr "Unesi dan po gregorijanskom kalendaru i opciono ime rođaka. Praznik se automatski pronalazi u podacima kalendarskog API-ja. Ako API nema podatke za taj dan, prikazuje se odgovarajuća poruka o grešci."
+
+msgid "slava_day_label"
+msgstr "Dan"
+
+msgid "slava_day_placeholder"
+msgstr "DD.MM. ili GGGG-MM-DD"
+
+msgid "slava_person_label"
+msgstr "Rođak / ime (opciono)"
+
+msgid "slava_person_placeholder"
+msgstr "npr. Baka, Marko"
+
+msgid "slava_gender_label"
+msgstr "Pol rođaka"
+
+msgid "slava_gender_f"
+msgstr "Ženski (Tvoja)"
+
+msgid "slava_gender_m"
+msgstr "Muški (Tvoj)"
+
+msgid "slava_add_button"
+msgstr "Dodaj slavu"
+
+msgid "slava_saved_title"
+msgstr "Sačuvane slave"
+
+msgid "slava_empty"
+msgstr "Još nije dodata nijedna slava."
+
+msgid "slava_entry_person"
+msgstr "Rođak"
+
+msgid "slava_entry_unknown"
+msgstr "Nepoznat praznik"
+
+msgid "slava_delete_button"
+msgstr "Obriši"
+
+msgid "slava_status_loading"
+msgstr "Praznik se učitava iz API-ja..."
+
+msgid "slava_status_added"
+msgstr "Slava je dodata:"
+
+msgid "slava_status_no_data"
+msgstr "U podacima API-ja nema praznika za ovaj dan. Proveri datum ili pokušaj kasnije."
+
+msgid "slava_status_api_error"
+msgstr "Podaci kalendarskog API-ja nisu mogli da se učitaju. Proveri konekciju i pokušaj ponovo."
+
+msgid "slava_status_invalid_date"
+msgstr "Nevažeći datum. Unesi format DD.MM. ili GGGG-MM-DD (npr. 19.12.)."
+
+msgid "slava_status_invalid_request"
+msgstr "Zahtev nije mogao da se obradi. Pokušaj ponovo."
+
+msgid "slava_status_duplicate"
+msgstr "Ova slava je već sačuvana."

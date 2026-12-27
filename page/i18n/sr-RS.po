@@ -13,5 +13,17 @@ msgstr "Danas nema posta"
 msgid "no_holiday"
 msgstr "Danas nema praznika"
 
+msgid "next_holiday"
+msgstr "Sledeći praznik:"
+
 msgid "today"
 msgstr "Danas"
+
+msgid "slava_label"
+msgstr "Slava"
+
+msgid "slava_reminder_text_f"
+msgstr "Tvoja {Name} ima danas Slavu"
+
+msgid "slava_reminder_text_m"
+msgstr "Tvoj {Name} ima danas Slavu"

@@ -13,5 +13,17 @@ msgstr "No fast today"
 msgid "no_holiday"
 msgstr "No feast today"
 
+msgid "next_holiday"
+msgstr "Next feast:"
+
 msgid "today"
 msgstr "Today"
+
+msgid "slava_label"
+msgstr "Slava"
+
+msgid "slava_reminder_text_f"
+msgstr "Your {Name} has Slava today"
+
+msgid "slava_reminder_text_m"
+msgstr "Your {Name} has Slava today"

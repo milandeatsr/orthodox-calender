@@ -18,3 +18,69 @@ msgstr "Serbisch (Latinica)"
 
 msgid "language_hint"
 msgstr "Wähle die App-Sprache. Standard ist Serbisch (Latinica). „Systemstandard“ folgt der Gerätesprache. Die Auswahl wird gespeichert und beim Laden der Daten auf der Uhr angewendet."
+
+msgid "slava_section_title"
+msgstr "Slava (Familienfeiertage)"
+
+msgid "slava_hint"
+msgstr "Tag im gregorianischen Kalender eingeben und optional einen Verwandten angeben. Der Feiertag wird automatisch aus der Kalender-API ermittelt. Falls die API für diesen Tag keine Daten hat, erscheint eine passende Fehlermeldung."
+
+msgid "slava_day_label"
+msgstr "Tag"
+
+msgid "slava_day_placeholder"
+msgstr "TT.MM. oder JJJJ-MM-TT"
+
+msgid "slava_person_label"
+msgstr "Verwandter / Name (optional)"
+
+msgid "slava_person_placeholder"
+msgstr "z. B. Oma, Marko"
+
+msgid "slava_gender_label"
+msgstr "Geschlecht des Verwandten"
+
+msgid "slava_gender_f"
+msgstr "Weiblich (Tvoja / Deine)"
+
+msgid "slava_gender_m"
+msgstr "Männlich (Tvoj / Dein)"
+
+msgid "slava_add_button"
+msgstr "Slava hinzufügen"
+
+msgid "slava_saved_title"
+msgstr "Gespeicherte Slavas"
+
+msgid "slava_empty"
+msgstr "Noch keine Slava hinzugefügt."
+
+msgid "slava_entry_person"
+msgstr "Verwandter"
+
+msgid "slava_entry_unknown"
+msgstr "Unbekannter Feiertag"
+
+msgid "slava_delete_button"
+msgstr "Löschen"
+
+msgid "slava_status_loading"
+msgstr "Feiertag wird aus der API geladen..."
+
+msgid "slava_status_added"
+msgstr "Slava hinzugefügt:"
+
+msgid "slava_status_no_data"
+msgstr "Für diesen Tag wurden in den API-Daten keine Feiertage gefunden. Bitte Datum prüfen oder später erneut versuchen."
+
+msgid "slava_status_api_error"
+msgstr "Die Kalender-API konnte nicht geladen werden. Bitte Verbindung prüfen und erneut versuchen."
+
+msgid "slava_status_invalid_date"
+msgstr "Ungültiges Datum. Bitte im Format TT.MM. oder JJJJ-MM-TT eingeben (z. B. 19.12.)."
+
+msgid "slava_status_invalid_request"
+msgstr "Die Anfrage konnte nicht verarbeitet werden. Bitte erneut versuchen."
+
+msgid "slava_status_duplicate"
+msgstr "Diese Slava ist bereits gespeichert."

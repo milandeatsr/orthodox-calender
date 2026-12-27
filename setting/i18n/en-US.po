@@ -18,3 +18,69 @@ msgstr "Serbian (Latin)"
 
 msgid "language_hint"
 msgstr "Choose the app language. Default is Serbian (Latin). System default follows the device language. The selection is saved and applied when the watch loads data."
+
+msgid "slava_section_title"
+msgstr "Slava (family feasts)"
+
+msgid "slava_hint"
+msgstr "Enter the Gregorian day and optionally a relative's name. The feast itself is looked up automatically from the calendar API. If the API has no entry for that day, an error message is shown."
+
+msgid "slava_day_label"
+msgstr "Day"
+
+msgid "slava_day_placeholder"
+msgstr "DD.MM. or YYYY-MM-DD"
+
+msgid "slava_person_label"
+msgstr "Relative / name (optional)"
+
+msgid "slava_person_placeholder"
+msgstr "e.g. Grandma, Marko"
+
+msgid "slava_gender_label"
+msgstr "Relative"
+
+msgid "slava_gender_f"
+msgstr "Female (Tvoja / Deine / Your)"
+
+msgid "slava_gender_m"
+msgstr "Male (Tvoj / Dein / Your)"
+
+msgid "slava_add_button"
+msgstr "Add Slava"
+
+msgid "slava_saved_title"
+msgstr "Saved Slavas"
+
+msgid "slava_empty"
+msgstr "No Slava added yet."
+
+msgid "slava_entry_person"
+msgstr "Relative"
+
+msgid "slava_entry_unknown"
+msgstr "Unknown feast"
+
+msgid "slava_delete_button"
+msgstr "Delete"
+
+msgid "slava_status_loading"
+msgstr "Looking up the feast in the API..."
+
+msgid "slava_status_added"
+msgstr "Slava added:"
+
+msgid "slava_status_no_data"
+msgstr "No feast found in the API data for this day. Please check the date or try again later."
+
+msgid "slava_status_api_error"
+msgstr "Could not load calendar API data. Please check your connection and try again."
+
+msgid "slava_status_invalid_date"
+msgstr "Invalid date. Use DD.MM. or YYYY-MM-DD (e.g. 19.12.)."
+
+msgid "slava_status_invalid_request"
+msgstr "Could not process the request. Please try again."
+
+msgid "slava_status_duplicate"
+msgstr "This Slava is already saved."
